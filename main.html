@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KINETIX.AI</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none'><defs><linearGradient id='logo-grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%23FFC801' /><stop offset='100%25' stop-color='%23FF9932' /></linearGradient></defs><path d='M16 2L29 9.5V24.5L16 32L3 24.5V9.5L16 2Z' stroke='%23114C5A' stroke-width='1.5' stroke-dasharray='2 2'/><path d='M12 11H20V19H12V11Z' fill='url(%23logo-grad)' /><path d='M16 7L25 11.5V20.5L16 25L7 20.5V11.5L16 7Z' stroke='url(%23logo-grad)' stroke-width='2'/><circle cx='16' cy='16' r='2' fill='%23F1F6F4'/></svg>">
+
+  <meta name="description"
+    content="Premium, high-converting, responsive AI-driven data automation platform. Engineered for architectural integrity and extreme speed." />
+  <meta property="og:title" content="Next-Gen AI-Driven Data Automation Platform " />
+  <meta property="og:description"
+    content="Premium AI-driven data automation platform landing page built with pure performance." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            arctic: "#F1F6F4",
+            forsythia: "#FFC801",
+            nocturnal: "#114C5A",
+            mint: "#D9E8E2",
+            saffron: "#FF9932",
+            oceanic: "#172836",
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            mono: ["JetBrains Mono", "monospace"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Strict Entrance Animation: Must complete under 500ms total execution timeline */
+    @keyframes pageFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-entrance {
+      animation: pageFadeIn 450ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-oceanic text-arctic font-sans antialiased overflow-x-hidden min-h-screen flex flex-col animate-entrance">
+  <header
+    class="border-b border-nocturnal/30 backdrop-blur-md sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
+    <div class="flex items-center space-x-3 select-none">
+      <svg class="w-8 h-8 filter drop-shadow-[0_0_8px_rgba(255,200,1,0.2)]" viewBox="0 0 32 32" fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFC801" />
+            <stop offset="100%" stop-color="#FF9932" />
+          </linearGradient>
+        </defs>
+        <path d="M16 2L29 9.5V24.5L16 32L3 24.5V9.5L16 2Z" stroke="#114C5A" stroke-width="1.5" stroke-opacity="0.4"
+          stroke-dasharray="2 2" />
+        <path d="M12 11H20V19H12V11Z" class="animate-pulse" fill="url(#logo-grad)" />
+        <path d="M16 7L25 11.5V20.5L16 25L7 20.5V11.5L16 7Z" stroke="url(#logo-grad)" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="16" cy="16" r="2" fill="#F1F6F4" />
+      </svg>
+      <span class="font-mono text-xl font-bold tracking-wider text-white">
+        KINETIX<span class="text-forsythia">.AI</span>
+      </span>
+    </div>
+    <nav class="hidden md:flex space-x-8 font-medium text-sm text-mint/80">
+      <a href="#features" class="hover:text-forsythia transition-colors duration-150">Features</a>
+      <a href="#pricing" class="hover:text-forsythia transition-colors duration-150">Pricing</a>
+    </nav>
+    <button
+      class="bg-forsythia text-oceanic font-mono px-4 py-2 rounded text-xs font-bold hover:bg-saffron transition-colors duration-200 shadow-md">
+      LAUNCH CONSOLE
+    </button>
+  </header>
+
+  <main class="flex-grow">
+    <section id="hero"
+      class="relative px-6 py-24 min-h-[85vh] flex flex-col items-center justify-center overflow-hidden bg-oceanic">
+      <div id="hero-3d-mesh" class="absolute inset-0 w-full h-full opacity-15 pointer-events-none" style="
+            transform-style: preserve-3d;
+            background-image:
+              linear-gradient(to right, #d9e8e2 1px, transparent 1px),
+              linear-gradient(to bottom, #d9e8e2 1px, transparent 1px);
+            background-size: 60px 60px;
+            transform: rotateX(60deg) translateY(-10%) translateZ(-100px);
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+          "></div>
+
+      <div class="absolute inset-0 w-full h-full pointer-events-none z-10 overflow-hidden">
+        <div id="hero-shape-1"
+          class="absolute top-[25%] left-[12%] w-6 h-6 bg-mint rounded-full shadow-[0_0_30px_#D9E8E2] animate-pulse transition-transform duration-500 ease-out">
+        </div>
+
+        <div id="hero-shape-2"
+          class="absolute top-[28%] right-[12%] w-10 h-10 border-2 border-forsythia rounded-md rotate-45 transition-transform duration-500 ease-out">
+        </div>
+
+        <div id="hero-shape-3"
+          class="absolute bottom-[28%] left-[22%] font-mono text-saffron text-3xl font-light select-none transition-transform duration-500 ease-out">
+          +
+        </div>
+
+        <div id="hero-shape-4"
+          class="absolute bottom-[32%] right-[18%] w-4 h-4 bg-forsythia rounded-full shadow-[0_0_20px_#FFC801] transition-transform duration-500 ease-out">
+        </div>
+      </div>
+
+      <div class="absolute top-1/4 left-1/4 w-72 h-72 bg-forsythia/10 rounded-full blur-[100px] pointer-events-none">
+      </div>
+      <div class="absolute bottom-1/4 right-1/4 w-72 h-72 bg-saffron/10 rounded-full blur-[100px] pointer-events-none">
+      </div>
+
+      <div class="relative z-20 text-center max-w-4xl mx-auto flex flex-col items-center justify-center">
+        <span
+          class="font-mono text-xs text-saffron uppercase tracking-widest bg-nocturnal/40 px-3 py-1 rounded-full border border-nocturnal/60 mb-6">
+          Next-Gen AI Platform
+        </span>
+        <h1 class="font-mono text-4xl md:text-6xl font-bold tracking-tight text-white mb-6 leading-tight">
+          Advanced AI-Driven <br />
+          <span class="text-forsythia relative">
+            Data Automation
+            <span class="absolute left-0 bottom-1 w-full h-1 bg-saffron/30 rounded"></span>
+          </span>
+        </h1>
+        <p class="text-mint/70 text-base md:text-lg max-w-2xl mb-10 font-sans leading-relaxed">
+          A premium automation environment engineered for structural
+          integrity, motion choreography, and zero global layout reflows.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#pricing"
+            class="bg-forsythia text-oceanic font-mono text-xs font-bold px-6 py-3.5 rounded hover:bg-saffron transition-colors duration-150 shadow-lg shadow-forsythia/10 tracking-wide">
+            INITIALIZE PRICING MATRIX
+          </a>
+          <a href="#features"
+            class="border border-mint/20 text-arctic font-mono text-xs font-bold px-6 py-3.5 rounded hover:bg-nocturnal/30 transition-all duration-150 tracking-wide">
+            EXPLORE CORE NODES
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="bg-oceanic/50 border-t border-nocturnal/20 py-20 px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-12">
+          <h2 class="font-mono text-2xl md:text-4xl font-bold text-white mb-4">
+            Engineered Core Features
+          </h2>
+          <p class="text-mint/60 max-w-md mx-auto text-sm font-sans">
+            High-throughput processing nodes with zero-dependency
+            architecture.
+          </p>
+        </div>
+
+        <div class="hidden md:grid grid-cols-3 gap-6 auto-rows-[160px]" id="bento-container">
+          <div data-index="0"
+            class="bento-node col-span-2 row-span-2 bg-oceanic border border-nocturnal/40 rounded-xl p-6 flex flex-col justify-between transition-all duration-300 cursor-pointer hover:border-forsythia hover:scale-[1.01] shadow-lg group">
+            <div class="flex justify-between items-start">
+              <div
+                class="p-3 bg-nocturnal/30 text-forsythia rounded-lg group-hover:bg-forsythia group-hover:text-oceanic transition-colors duration-200">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M2 12h4m4 0h4m4 0h4M4 8h4v8H4V8zm12 0h4v8h-4V8zM9 10a2 2 0 110-4 2 2 0 010 4zm0 8a2 2 0 110-4 2 2 0 010 4z" />
+                </svg>
+              </div>
+              <span
+                class="font-mono text-[10px] text-mint/40 border border-nocturnal/60 px-2 py-0.5 rounded">NODE_01</span>
+            </div>
+            <div>
+              <h3
+                class="font-mono text-lg font-bold text-white mb-2 group-hover:text-forsythia transition-colors duration-150">
+                Autonomous Pipelines
+              </h3>
+              <p class="text-mint/60 text-sm max-w-md">
+                Continuous stream integration loops that automatically
+                discover structural changes in dataset configurations and maps
+                them mapping nodes in real-time.
+              </p>
+            </div>
+          </div>
+
+          <div data-index="1"
+            class="bento-node col-span-1 row-span-1 bg-oceanic border border-nocturnal/40 rounded-xl p-6 flex flex-col justify-between transition-all duration-300 cursor-pointer hover:border-forsythia hover:scale-[1.01] shadow-lg group">
+            <div class="flex justify-between items-start">
+              <div
+                class="p-2.5 bg-nocturnal/30 text-mint rounded-lg group-hover:bg-forsythia group-hover:text-oceanic transition-colors duration-200">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h3
+                class="font-mono text-sm font-bold text-white mb-1 group-hover:text-forsythia transition-colors duration-150">
+                Vector Neural Search
+              </h3>
+              <p class="text-mint/50 text-xs">
+                Sub-5ms global metadata retrieval indexes.
+              </p>
+            </div>
+          </div>
+
+          <div data-index="2"
+            class="bento-node col-span-1 row-span-1 bg-oceanic border border-nocturnal/40 rounded-xl p-6 flex flex-col justify-between transition-all duration-300 cursor-pointer hover:border-forsythia hover:scale-[1.01] shadow-lg group">
+            <div class="flex justify-between items-start">
+              <div
+                class="p-2.5 bg-nocturnal/30 text-mint rounded-lg group-hover:bg-forsythia group-hover:text-oceanic transition-colors duration-200">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h3
+                class="font-mono text-sm font-bold text-white mb-1 group-hover:text-forsythia transition-colors duration-150">
+                Isomorphic Relations
+              </h3>
+              <p class="text-mint/50 text-xs">
+                Direct structural binding to local models.
+              </p>
+            </div>
+          </div>
+
+          <div data-index="3"
+            class="bento-node col-span-3 row-span-1 bg-oceanic border border-nocturnal/40 rounded-xl p-6 flex flex-row items-center justify-between transition-all duration-300 cursor-pointer hover:border-forsythia hover:scale-[1.005] shadow-lg group">
+            <div class="max-w-xl">
+              <h3
+                class="font-mono text-base font-bold text-white mb-2 group-hover:text-forsythia transition-colors duration-150">
+                Quantum Network Core
+              </h3>
+              <p class="text-mint/60 text-xs">
+                Distributed automation pipelines orchestrated across
+                geographically isolated database engines without sacrificing
+                relational integrity metrics.
+              </p>
+            </div>
+            <div
+              class="p-4 bg-nocturnal/30 text-mint rounded-xl group-hover:bg-forsythia group-hover:text-oceanic transition-colors duration-200 ml-4 shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="block md:hidden space-y-4" id="accordion-container">
+          <div
+            class="accordion-item bg-oceanic border border-nocturnal/40 rounded-xl overflow-hidden transition-all duration-300">
+            <button onclick="handleAccordionClick(0)"
+              class="w-full p-5 flex justify-between items-center text-left font-mono text-sm font-bold text-white focus:outline-none">
+              <span>Autonomous Pipelines</span>
+              <svg id="accordion-arrow-0" class="w-4 h-4 text-mint/50 transition-transform duration-300 transform"
+                fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div id="accordion-body-0" class="max-h-0 opacity-0 transition-all duration-300 ease-in-out">
+              <p class="p-5 pt-0 text-mint/60 text-xs font-sans leading-relaxed border-t border-nocturnal/10">
+                Continuous stream integration loops that automatically
+                discover structural changes in dataset configurations and maps
+                them mapping nodes in real-time.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="accordion-item bg-oceanic border border-nocturnal/40 rounded-xl overflow-hidden transition-all duration-300">
+            <button onclick="handleAccordionClick(1)"
+              class="w-full p-5 flex justify-between items-center text-left font-mono text-sm font-bold text-white focus:outline-none">
+              <span>Vector Neural Search</span>
+              <svg id="accordion-arrow-1" class="w-4 h-4 text-mint/50 transition-transform duration-300 transform"
+                fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div id="accordion-body-1" class="max-h-0 opacity-0 transition-all duration-300 ease-in-out">
+              <p class="p-5 pt-0 text-mint/60 text-xs font-sans leading-relaxed border-t border-nocturnal/10">
+                Sub-5ms global metadata retrieval indexes engineered directly
+                into localized node clusters.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="accordion-item bg-oceanic border border-nocturnal/40 rounded-xl overflow-hidden transition-all duration-300">
+            <button onclick="handleAccordionClick(2)"
+              class="w-full p-5 flex justify-between items-center text-left font-mono text-sm font-bold text-white focus:outline-none">
+              <span>Isomorphic Relations</span>
+              <svg id="accordion-arrow-2" class="w-4 h-4 text-mint/50 transition-transform duration-300 transform"
+                fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div id="accordion-body-2" class="max-h-0 opacity-0 transition-all duration-300 ease-in-out">
+              <p class="p-5 pt-0 text-mint/60 text-xs font-sans leading-relaxed border-t border-nocturnal/10">
+                Direct structural binding to local models ensuring context
+                persistence during runtime cycles.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="accordion-item bg-oceanic border border-nocturnal/40 rounded-xl overflow-hidden transition-all duration-300">
+            <button onclick="handleAccordionClick(3)"
+              class="w-full p-5 flex justify-between items-center text-left font-mono text-sm font-bold text-white focus:outline-none">
+              <span>Quantum Network Core</span>
+              <svg id="accordion-arrow-3" class="w-4 h-4 text-mint/50 transition-transform duration-300 transform"
+                fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div id="accordion-body-3" class="max-h-0 opacity-0 transition-all duration-300 ease-in-out">
+              <p class="p-5 pt-0 text-mint/60 text-xs font-sans leading-relaxed border-t border-nocturnal/10">
+                Distributed automation pipelines orchestrated across
+                geographically isolated database engines without sacrificing
+                relational integrity metrics.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="bg-oceanic/80 border-t border-nocturnal/20 py-20 px-6 relative overflow-hidden">
+      <div
+        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-nocturnal/20 rounded-full blur-[120px] pointer-events-none">
+      </div>
+
+      <div class="max-w-5xl mx-auto relative z-10">
+        <div class="text-center mb-12">
+          <h2 class="font-mono text-2xl md:text-4xl font-bold text-white mb-4">
+            Matrix-Driven Pricing
+          </h2>
+          <p class="text-mint/60 max-w-md mx-auto text-sm font-sans">
+            Dynamic regional tariffs computed natively with zero global layout
+            reflows.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-12">
+          <div class="bg-oceanic border border-nocturnal/40 p-1 rounded-lg flex items-center">
+            <button id="toggle-monthly"
+              class="px-4 py-1.5 rounded-md text-xs font-mono font-medium transition-all duration-150 bg-forsythia text-oceanic">
+              Monthly
+            </button>
+            <button id="toggle-annual"
+              class="px-4 py-1.5 rounded-md text-xs font-mono font-medium text-mint/60 hover:text-white transition-all duration-150">
+              Annual
+              <span class="text-saffron text-[10px] ml-1 font-bold">-20%</span>
+            </button>
+          </div>
+
+          <div class="relative">
+            <select id="currency-select"
+              class="appearance-none bg-oceanic border border-nocturnal/40 text-mint font-mono text-xs rounded-lg px-4 py-2 pr-8 focus:outline-none focus:border-forsythia cursor-pointer transition-colors duration-150">
+              <option value="INR">INR (₹)</option>
+              <option value="USD" selected>USD ($)</option>
+              <option value="EUR">EUR (€)</option>
+            </select>
+            <div class="absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none text-mint/40 w-3 h-3">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" fill="currentColor" class="rotate-180">
+                <path
+                  d="M182.6 137.4c-12.5-12.5-32.8-12.5-45.3 0l-128 128c-9.2 9.2-11.9 22.9-6.9 34.9s16.6 19.8 29.6 19.8H288c12.9 0 24.6-7.8 29.6-19.8s2.2-25.7-6.9-34.9l-128-128z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-oceanic/40 border border-nocturnal/30 rounded-xl p-6 flex flex-col justify-between backdrop-blur-sm hover:border-nocturnal transition-all duration-200">
+            <div>
+              <div class="w-8 h-8 rounded bg-nocturnal/30 flex items-center justify-center text-mint mb-4">
+                <svg class="w-5 h-5 text-mint" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12.378 1.602a.75.75 0 00-.756 0L3.122 6.512A.75.75 0 002.75 7.16v9.678a.75.75 0 00.372.649l8.5 4.911a.75.75 0 00.756 0l8.5-4.911a.75.75 0 00.372-.649V7.16a.75.75 0 00-.372-.649l-8.5-4.91a.1.1 0 00-.002.002z" />
+                </svg>
+              </div>
+              <h3 class="font-mono text-sm text-mint tracking-wide uppercase">Sandbox</h3>
+              <div class="my-4 flex flex-col justify-center items-start min-h-[76px]">
+                <div class="flex items-baseline">
+                  <span class="text-mint/60 font-mono text-lg mr-1 id-currency-symbol">$</span>
+                  <span class="text-4xl font-bold tracking-tight text-white font-mono id-price"
+                    data-tier="tier1">0</span>
+                  <span id="id-period-text-tier1" class="text-mint/40 text-xs font-mono ml-2">/mo</span>
+                </div>
+                <div id="id-discount-container-tier1"
+                  class="text-xs font-mono text-mint/40 line-through mt-1 opacity-0 transition-opacity duration-150">
+                  <span class="id-slashed-symbol">$</span><span class="id-slashed-price">0</span>
+                </div>
+              </div>
+              <p class="text-mint/50 text-xs mb-6">Core architectural test-bed for isolated automation debugging.</p>
+            </div>
+            <button
+              class="w-full py-2 bg-nocturnal/40 hover:bg-nocturnal/60 border border-nocturnal/50 text-white font-mono text-xs rounded transition-colors duration-150">Initialize
+              Environment</button>
+          </div>
+
+          <div
+            class="bg-oceanic/90 border-2 border-forsythia rounded-xl p-6 flex flex-col justify-between relative shadow-xl shadow-forsythia/5">
+            <span
+              class="absolute -top-3 left-6 bg-forsythia text-oceanic font-mono text-[10px] uppercase tracking-widest font-bold px-2 py-0.5 rounded">Production
+              Ready</span>
+            <div>
+              <div class="w-8 h-8 rounded bg-forsythia/10 flex items-center justify-center text-forsythia mb-4">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M11 2.05v9.95h9.95c-.44 5.05-4.95 9.05-9.95 9.05-5.52 0-10-4.48-10-10 0-5 4-9.51 9.05-9.95z" />
+                </svg>
+              </div>
+              <h3 class="font-mono text-sm text-forsythia tracking-wide uppercase">Production</h3>
+              <div class="my-4 flex flex-col justify-center items-start min-h-[76px]">
+                <div class="flex items-baseline">
+                  <span class="text-forsythia font-mono text-lg mr-1 id-currency-symbol">$</span>
+                  <span class="text-4xl font-bold tracking-tight text-white font-mono id-price"
+                    data-tier="tier2">29</span>
+                  <span id="id-period-text-tier2" class="text-mint/40 text-xs font-mono ml-2">/mo</span>
+                </div>
+                <div id="id-discount-container-tier2"
+                  class="text-xs font-mono text-mint/40 line-through mt-1 opacity-0 transition-opacity duration-150">
+                  <span class="id-slashed-symbol">$</span><span class="id-slashed-price">0</span>
+                </div>
+              </div>
+              <p class="text-mint/70 text-xs mb-6">Full processing arrays with localized regional data persistence.</p>
+            </div>
+            <button
+              class="w-full py-2 bg-forsythia hover:bg-saffron text-oceanic font-mono font-bold text-xs rounded transition-colors duration-150">Deploy
+              Pipeline</button>
+          </div>
+
+          <div
+            class="bg-oceanic/40 border border-nocturnal/30 rounded-xl p-6 flex flex-col justify-between backdrop-blur-sm hover:border-nocturnal transition-all duration-200">
+            <div>
+              <div class="w-8 h-8 rounded bg-nocturnal/30 flex items-center justify-center text-mint mb-4">
+                <svg class="w-5 h-5 text-mint" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                </svg>
+              </div>
+              <h3 class="font-mono text-sm text-mint tracking-wide uppercase">Enterprise</h3>
+              <div class="my-4 flex flex-col justify-center items-start min-h-[76px]">
+                <div class="flex items-baseline">
+                  <span class="text-mint/60 font-mono text-lg mr-1 id-currency-symbol">$</span>
+                  <span class="text-4xl font-bold tracking-tight text-white font-mono id-price"
+                    data-tier="tier3">79</span>
+                  <span id="id-period-text-tier3" class="text-mint/40 text-xs font-mono ml-2">/mo</span>
+                </div>
+                <div id="id-discount-container-tier3"
+                  class="text-xs font-mono text-mint/40 line-through mt-1 opacity-0 transition-opacity duration-150">
+                  <span class="id-slashed-symbol">$</span><span class="id-slashed-price">0</span>
+                </div>
+              </div>
+              <p class="text-mint/50 text-xs mb-6">Unlimited concurrency loops over deep distributed networks.</p>
+            </div>
+            <button
+              class="w-full py-2 bg-nocturnal/40 hover:bg-nocturnal/60 border border-nocturnal/50 text-white font-mono text-xs rounded transition-colors duration-150">Contact
+              Operations</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-nocturnal/30 bg-oceanic/90 py-8 px-6 text-center text-xs text-mint/50 font-mono">
+    &copy; 2026 Next-Gen AI Platform. All rights reserved. Speed Run Execution
+    Phase.
+  </footer>
+  <script>
+    // 1. Strict Configuration Matrix Mapping (Bypasses Framework Reconciliation Loops)
+    const PRICING_MATRIX = {
+      tier1: { base: 0, tariffs: { INR: 1, USD: 1, EUR: 1 } },
+      tier2: { base: 29, tariffs: { INR: 82, USD: 1, EUR: 0.92 } },
+      tier3: { base: 79, tariffs: { INR: 82, USD: 1, EUR: 0.92 } },
+    };
+
+    const SYMBOLS = { INR: "₹", USD: "$", EUR: "€" };
+
+    // 2. Tracking State locally inside a lightweight variable structure
+    let currentBilling = "monthly"; // Options: 'monthly', 'annual'
+    let currentCurrency = "USD";
+
+    // 3. Cache DOM Node Arrays Directly to Prevent Layout Thrashing Lookups
+    const priceElements = document.querySelectorAll(".id-price");
+    const symbolElements = document.querySelectorAll(".id-currency-symbol");
+
+    const toggleMonthly = document.getElementById("toggle-monthly");
+    const toggleAnnual = document.getElementById("toggle-annual");
+    const currencySelect = document.getElementById("currency-select");
+
+    // 4. Isolated Processing Engine: Targets *only* structural text nodes
+    // Upgraded Isolated Pricing Engine (Computes Year Totals + Dynamic Slash Overlays)
+    function calculateAndRenderPrices() {
+      const isAnnual = currentBilling === 'annual';
+      const monthsMultiplier = isAnnual ? 12 : 1;
+
+      priceElements.forEach(element => {
+        const tierKey = element.getAttribute('data-tier');
+        const dataRow = PRICING_MATRIX[tierKey];
+
+        const periodText = document.getElementById(`id-period-text-${tierKey}`);
+        const discountContainer = document.getElementById(`id-discount-container-${tierKey}`);
+
+        if (dataRow.base === 0) {
+          element.textContent = "0";
+          if (periodText) periodText.textContent = isAnnual ? "/yr" : "/mo";
+          if (discountContainer) discountContainer.classList.add('opacity-0');
+          return;
+        }
+
+        // 1. Calculate base line tariff cost mapped to current currency values across time frame
+        const regionalBasePrice = dataRow.base * dataRow.tariffs[currentCurrency] * monthsMultiplier;
+
+        // 2. Apply the strict flat 20% discount on the year scale if annual billing cycle is true
+        const dynamicDiscountedPrice = regionalBasePrice * (isAnnual ? 0.80 : 1.0);
+
+        // 3. Inject calculations cleanly into leaf node fragments
+        element.textContent = Math.round(dynamicDiscountedPrice);
+        if (periodText) periodText.textContent = isAnnual ? "/yr" : "/mo";
+
+        // 4. Update the slashed value configuration elements
+        if (isAnnual) {
+          if (discountContainer) {
+            discountContainer.querySelector('.id-slashed-price').textContent = Math.round(regionalBasePrice);
+            discountContainer.querySelector('.id-slashed-symbol').textContent = SYMBOLS[currentCurrency];
+            discountContainer.classList.remove('opacity-0');
+          }
+        } else {
+          if (discountContainer) {
+            discountContainer.classList.add('opacity-0');
+          }
+        }
+      });
+
+      symbolElements.forEach(element => {
+        element.textContent = SYMBOLS[currentCurrency];
+      });
+    }
+
+    // 5. Atomic Event Listeners for UI Controls
+    toggleMonthly.addEventListener("click", () => {
+      if (currentBilling === "monthly") return;
+      currentBilling = "monthly";
+
+      // Quick Micro-interaction Styling Swap (Remains under 150ms parameter execution layout)
+      toggleMonthly.className =
+        "px-4 py-1.5 rounded-md text-xs font-mono font-medium transition-all duration-150 bg-forsythia text-oceanic";
+      toggleAnnual.className =
+        "px-4 py-1.5 rounded-md text-xs font-mono font-medium text-mint/60 hover:text-white transition-all duration-150";
+
+      calculateAndRenderPrices();
+    });
+
+    toggleAnnual.addEventListener("click", () => {
+      if (currentBilling === "annual") return;
+      currentBilling = "annual";
+
+      toggleAnnual.className =
+        "px-4 py-1.5 rounded-md text-xs font-mono font-medium transition-all duration-150 bg-forsythia text-oceanic";
+      toggleMonthly.className =
+        "px-4 py-1.5 rounded-md text-xs font-mono font-medium text-mint/60 hover:text-white transition-all duration-150";
+
+      calculateAndRenderPrices();
+    });
+
+    currencySelect.addEventListener("change", (e) => {
+      currentCurrency = e.target.value;
+      calculateAndRenderPrices();
+    });
+
+    // Execute initial compilation loop on page instantiation
+    calculateAndRenderPrices();
+
+    // ==========================================
+    // FEATURE 2: BENTO-TO-ACCORDION REFLOW LOGIC
+    // ==========================================
+
+    let activeFeatureIndex = 0; // State memory holder sharing active context across viewports
+
+    // 1. Desktop Track Engine: Track active nodes upon mouse intersection
+    const bentoNodes = document.querySelectorAll(".bento-node");
+
+    bentoNodes.forEach((node) => {
+      node.addEventListener("mouseenter", () => {
+        const index = parseInt(node.getAttribute("data-index"));
+        activeFeatureIndex = index;
+        highlightBentoNode(index);
+      });
+    });
+
+    function highlightBentoNode(activeIndex) {
+      bentoNodes.forEach((node) => {
+        const idx = parseInt(node.getAttribute("data-index"));
+        if (idx === activeIndex) {
+          node.classList.add(
+            "border-forsythia",
+            "scale-[1.01]",
+            "bg-oceanic/90",
+          );
+          node.classList.remove("border-nocturnal/40", "bg-oceanic");
+        } else {
+          node.classList.remove(
+            "border-forsythia",
+            "scale-[1.01]",
+            "bg-oceanic/90",
+          );
+          node.classList.add("border-nocturnal/40", "bg-oceanic");
+        }
+      });
+    }
+
+    // 2. Mobile Accordion Transition Controller
+    function handleAccordionClick(clickedIndex) {
+      // Toggle behavior if clicking an already active panel on mobile
+      if (
+        activeFeatureIndex === clickedIndex &&
+        document.getElementById(`accordion-body-${clickedIndex}`).style
+          .maxHeight !== "0px" &&
+        document.getElementById(`accordion-body-${clickedIndex}`).style
+          .maxHeight !== ""
+      ) {
+        closeAllAccordions();
+        return;
+      }
+      activeFeatureIndex = clickedIndex;
+      renderAccordionState();
+    }
+
+    function renderAccordionState() {
+      for (let i = 0; i < 4; i++) {
+        const body = document.getElementById(`accordion-body-${i}`);
+        const arrow = document.getElementById(`accordion-arrow-${i}`);
+        const itemElement = body.parentElement;
+
+        if (i === activeFeatureIndex) {
+          // Open item safely using hardware accelerated CSS parameters [cite: 61]
+          body.style.maxHeight = "160px"; // Give it enough fluid headroom
+          body.style.opacity = "1";
+          arrow.style.transform = "rotate(180deg)"; // Turn chevron up
+          itemElement.classList.add("border-forsythia");
+          itemElement.classList.remove("border-nocturnal/40");
+        } else {
+          // Collapse non-active nodes safely
+          body.style.maxHeight = "0px";
+          body.style.opacity = "0";
+          arrow.style.transform = "rotate(0deg)";
+          itemElement.classList.remove("border-forsythia");
+          itemElement.classList.add("border-nocturnal/40");
+        }
+      }
+    }
+
+    function closeAllAccordions() {
+      for (let i = 0; i < 4; i++) {
+        document.getElementById(`accordion-body-${i}`).style.maxHeight =
+          "0px";
+        document.getElementById(`accordion-body-${i}`).style.opacity = "0";
+        document.getElementById(`accordion-arrow-${i}`).style.transform =
+          "rotate(0deg)";
+        document
+          .getElementById(`accordion-body-${i}`)
+          .parentElement.classList.replace(
+            "border-forsythia",
+            "border-nocturnal/40",
+          );
+      }
+    }
+
+    // 3. THE CONTEXT LOCK CONSTRAINT
+    // Debounced Window Resize Listener tracking cross-breakpoint viewport boundaries
+    let lastWindowWidth = window.innerWidth;
+
+    window.addEventListener("resize", () => {
+      const currentWidth = window.innerWidth;
+
+      // Check if browser crossed mobile breakpoint threshold (768px)
+      if (lastWindowWidth >= 768 && currentWidth < 768) {
+        // Transferring exact active context from desktop hover states over to mobile panels
+        renderAccordionState();
+      } else if (lastWindowWidth < 768 && currentWidth >= 768) {
+        // Transferring active mobile panel index state context cleanly back to desktop grid highlight
+        highlightBentoNode(activeFeatureIndex);
+      }
+
+      lastWindowWidth = currentWidth;
+    });
+
+    // Run initial rendering loop to bind default index structure
+    highlightBentoNode(activeFeatureIndex);
+    renderAccordionState();
+
+    // ==========================================
+    // INTERACTIVE 3D PERSPECTIVE MESH ENGINE
+    // ==========================================
+    const meshElement = document.getElementById("hero-3d-mesh");
+    const heroSection = document.getElementById("hero");
+
+    // Attach tracking listener to the bounding box of the parent hero block
+    heroSection.addEventListener("mousemove", (e) => {
+      const rect = heroSection.getBoundingClientRect();
+
+      // 1. Calculate relative mouse coordinate offsets (-0.5 to +0.5 space coordinates)
+      const xOffset = (e.clientX - rect.left) / rect.width - 0.5;
+      const yOffset = (e.clientY - rect.top) / rect.height - 0.5;
+
+      // 2. Map coordinates onto clean angular tilt boundaries
+      // Max tilt limit sets bounded orientation rules to prevent visual clipping bugs
+      const maxRotationX = 65; // Base angle tilt offset
+      const tiltX = maxRotationX - yOffset * 15; // Mouse movement skews plane up/down
+      const tiltY = xOffset * 20; // Mouse movement tilts grid left/right
+      const translateZ = -80 + yOffset * 30; // Adds subtle depth tracking
+
+      // 3. Inject hardware-accelerated style assignments directly into the DOM layer
+      meshElement.style.transform = `rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateZ(${translateZ}px) translateY(-10%)`;
+    });
+
+    // Reset layout seamlessly when mouse leaves target tracking stage bounds
+    heroSection.addEventListener("mouseleave", () => {
+      meshElement.style.transform = `rotateX(60deg) rotateY(0deg) translateZ(-100px) translateY(-10%)`;
+    });
+  </script>
+
+  <script>
+    // Layered 3D Parallax & Motion Engine
+    (function () {
+      const meshElement = document.getElementById("hero-3d-mesh");
+      const s1 = document.getElementById("hero-shape-1");
+      const s2 = document.getElementById("hero-shape-2");
+      const s3 = document.getElementById("hero-shape-3");
+      const s4 = document.getElementById("hero-shape-4");
+      const heroSection = document.getElementById("hero");
+
+      if (!heroSection) return;
+
+      heroSection.addEventListener("mousemove", (e) => {
+        const rect = heroSection.getBoundingClientRect();
+
+        // Map cursor relative coordinates (-0.5 to +0.5 space offsets)
+        const xOffset = (e.clientX - rect.left) / rect.width - 0.5;
+        const yOffset = (e.clientY - rect.top) / rect.height - 0.5;
+
+        // 1. Keep the grid mesh tracking smoothly with gentle angles
+        if (meshElement) {
+          const tiltX = 60 - yOffset * 8;
+          const tiltY = xOffset * 10;
+          meshElement.style.transform = `rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateZ(-100px) translateY(-10%)`;
+        }
+
+        // 2. Drive the shapes at completely different pixel tracking multipliers
+        // This creates a physical distance illusion (holographic parallax depth)
+        if (s1)
+          s1.style.transform = `translate3d(${xOffset * -45}px, ${yOffset * -45}px, 0)`;
+        if (s2)
+          s2.style.transform = `translate3d(${xOffset * 60}px, ${yOffset * 60}px, 0) rotate(45deg)`;
+        if (s3)
+          s3.style.transform = `translate3d(${xOffset * -25}px, ${yOffset * -25}px, 0)`;
+        if (s4)
+          s4.style.transform = `translate3d(${xOffset * 40}px, ${yOffset * 40}px, 0)`;
+      });
+
+      // Clear tracking layers cleanly when cursor leaves target container
+      heroSection.addEventListener("mouseleave", () => {
+        if (meshElement)
+          meshElement.style.transform = `rotateX(60deg) rotateY(0deg) translateZ(-100px) translateY(-10%)`;
+        if (s1) s1.style.transform = `translate3d(0, 0, 0)`;
+        if (s2) s2.style.transform = `translate3d(0, 0, 0) rotate(45deg)`;
+        if (s3) s3.style.transform = `translate3d(0, 0, 0)`;
+        if (s4) s4.style.transform = `translate3d(0, 0, 0)`;
+      });
+    })();
+  </script>
+</body>
+
+</html>
